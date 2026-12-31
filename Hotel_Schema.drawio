@@ -1,0 +1,635 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="s" name="Schema">
+    <mxGraphModel dx="2146" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RoomAmenity" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="RoomAmenity" vertex="1">
+          <mxGeometry height="90" width="220" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.RoomNumber" parent="RoomAmenity" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.RoomNumber.0" parent="RoomAmenity.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.RoomNumber.1" parent="RoomAmenity.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="RoomNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.Amenity" parent="RoomAmenity" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.Amenity.0" parent="RoomAmenity.Amenity" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RoomAmenity.Amenity.1" parent="RoomAmenity.Amenity" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="Amenity" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Room" vertex="1">
+          <mxGeometry height="210" width="220" x="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomNumber" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomNumber.0" parent="Room.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomNumber.1" parent="Room.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="RoomNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomType" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomType.0" parent="Room.RoomType" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.RoomType.1" parent="Room.RoomType" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="RoomType" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Capacity" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Capacity.0" parent="Room.Capacity" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Capacity.1" parent="Room.Capacity" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Capacity" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.DailyRate" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.DailyRate.0" parent="Room.DailyRate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.DailyRate.1" parent="Room.DailyRate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="DailyRate" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Availability" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Availability.0" parent="Room.Availability" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.Availability.1" parent="Room.Availability" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Availability" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.HotelId" parent="Room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.HotelId.0" parent="Room.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Room.HotelId.1" parent="Room.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;" value="HotelId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Hotel" vertex="1">
+          <mxGeometry height="240" width="220" x="860" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.HotelId" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.HotelId.0" parent="Hotel.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.HotelId.1" parent="Hotel.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="HotelId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Name" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Name.0" parent="Hotel.Name" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Name.1" parent="Hotel.Name" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Name" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.StarRating" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.StarRating.0" parent="Hotel.StarRating" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.StarRating.1" parent="Hotel.StarRating" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="StarRating" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Address" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Address.0" parent="Hotel.Address" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.Address.1" parent="Hotel.Address" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Address" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.City" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.City.0" parent="Hotel.City" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.City.1" parent="Hotel.City" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="City" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ContactNumber" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ContactNumber.0" parent="Hotel.ContactNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ContactNumber.1" parent="Hotel.ContactNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="ContactNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ManagerId" parent="Hotel" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ManagerId.0" parent="Hotel.ManagerId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Hotel.ManagerId.1" parent="Hotel.ManagerId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;" value="ManagerId [Unique]" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Staff" vertex="1">
+          <mxGeometry height="180" width="220" x="1240" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.StaffId" parent="Staff" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.StaffId.0" parent="Staff.StaffId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.StaffId.1" parent="Staff.StaffId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="StaffId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.FullName" parent="Staff" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.FullName.0" parent="Staff.FullName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.FullName.1" parent="Staff.FullName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="FullName" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Position" parent="Staff" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Position.0" parent="Staff.Position" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Position.1" parent="Staff.Position" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Position" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Salary" parent="Staff" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Salary.0" parent="Staff.Salary" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.Salary.1" parent="Staff.Salary" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Salary" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.HotelId" parent="Staff" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.HotelId.0" parent="Staff.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Staff.HotelId.1" parent="Staff.HotelId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;" value="HotelId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Reservations_Rooms" vertex="1">
+          <mxGeometry height="90" width="220" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.ReservationId" parent="Reservations_Rooms" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.ReservationId.0" parent="Reservations_Rooms.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.ReservationId.1" parent="Reservations_Rooms.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="ReservationId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.RoomNumber" parent="Reservations_Rooms" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.RoomNumber.0" parent="Reservations_Rooms.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK2" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Rooms.RoomNumber.1" parent="Reservations_Rooms.RoomNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="RoomNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Reservation" vertex="1">
+          <mxGeometry height="270" width="220" x="860" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationId" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationId.0" parent="Reservation.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationId.1" parent="Reservation.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="ReservationId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.BookingDate" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.BookingDate.0" parent="Reservation.BookingDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.BookingDate.1" parent="Reservation.BookingDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="BookingDate" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckInDate" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckInDate.0" parent="Reservation.CheckInDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckInDate.1" parent="Reservation.CheckInDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="CheckInDate" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckOutDate" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckOutDate.0" parent="Reservation.CheckOutDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.CheckOutDate.1" parent="Reservation.CheckOutDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="CheckOutDate" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfAdults" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfAdults.0" parent="Reservation.NumberOfAdults" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfAdults.1" parent="Reservation.NumberOfAdults" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="NumberOfAdults" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfChildren" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfChildren.0" parent="Reservation.NumberOfChildren" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.NumberOfChildren.1" parent="Reservation.NumberOfChildren" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="NumberOfChildren" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.TotalPrice" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.TotalPrice.0" parent="Reservation.TotalPrice" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.TotalPrice.1" parent="Reservation.TotalPrice" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="TotalPrice" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationStatus" parent="Reservation" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationStatus.0" parent="Reservation.ReservationStatus" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservation.ReservationStatus.1" parent="Reservation.ReservationStatus" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="ReservationStatus" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Reservations_Services" vertex="1">
+          <mxGeometry height="90" width="220" x="1240" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ReservationId" parent="Reservations_Services" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ReservationId.0" parent="Reservations_Services.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ReservationId.1" parent="Reservations_Services.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="ReservationId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ServiceId" parent="Reservations_Services" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ServiceId.0" parent="Reservations_Services.ServiceId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK2" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Services.ServiceId.1" parent="Reservations_Services.ServiceId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="ServiceId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Guest" vertex="1">
+          <mxGeometry height="180" width="220" x="100" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.GuestId" parent="Guest" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.GuestId.0" parent="Guest.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.GuestId.1" parent="Guest.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="GuestId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.FullName" parent="Guest" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.FullName.0" parent="Guest.FullName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.FullName.1" parent="Guest.FullName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="FullName" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.DateOfBirth" parent="Guest" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.DateOfBirth.0" parent="Guest.DateOfBirth" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.DateOfBirth.1" parent="Guest.DateOfBirth" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="DateOfBirth" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.Nationality" parent="Guest" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.Nationality.0" parent="Guest.Nationality" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.Nationality.1" parent="Guest.Nationality" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Nationality" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.PassportNumber" parent="Guest" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.PassportNumber.0" parent="Guest.PassportNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Guest.PassportNumber.1" parent="Guest.PassportNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="PassportNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Reservations_Guests" vertex="1">
+          <mxGeometry height="90" width="220" x="480" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.ReservationId" parent="Reservations_Guests" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.ReservationId.0" parent="Reservations_Guests.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.ReservationId.1" parent="Reservations_Guests.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="ReservationId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.GuestId" parent="Reservations_Guests" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.GuestId.0" parent="Reservations_Guests.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK2" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Guests.GuestId.1" parent="Reservations_Guests.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="GuestId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Service" vertex="1">
+          <mxGeometry height="180" width="220" x="1240" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceId" parent="Service" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceId.0" parent="Service.ServiceId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceId.1" parent="Service.ServiceId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="ServiceId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceName" parent="Service" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceName.0" parent="Service.ServiceName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.ServiceName.1" parent="Service.ServiceName" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="ServiceName" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.RequestDate" parent="Service" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.RequestDate.0" parent="Service.RequestDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.RequestDate.1" parent="Service.RequestDate" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="RequestDate" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.Charge" parent="Service" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.Charge.0" parent="Service.Charge" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.Charge.1" parent="Service.Charge" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Charge" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.StaffId" parent="Service" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.StaffId.0" parent="Service.StaffId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Service.StaffId.1" parent="Service.StaffId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;" value="StaffId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="GuestContact" vertex="1">
+          <mxGeometry height="90" width="220" x="100" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.GuestId" parent="GuestContact" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.GuestId.0" parent="GuestContact.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.GuestId.1" parent="GuestContact.GuestId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="GuestId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.ContactDetails" parent="GuestContact" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.ContactDetails.0" parent="GuestContact.ContactDetails" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GuestContact.ContactDetails.1" parent="GuestContact.ContactDetails" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="ContactDetails" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Reservations_Payments" vertex="1">
+          <mxGeometry height="90" width="220" x="860" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.ReservationId" parent="Reservations_Payments" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.ReservationId.0" parent="Reservations_Payments.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK1" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.ReservationId.1" parent="Reservations_Payments.ReservationId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="ReservationId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.PaymentId" parent="Reservations_Payments" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.PaymentId.0" parent="Reservations_Payments.PaymentId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=#FF9999;fontStyle=1;" value="PK,FK2" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Reservations_Payments.PaymentId.1" parent="Reservations_Payments.PaymentId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=#FF9999;align=left;spacingLeft=6;fontStyle=5;" value="PaymentId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;fontSize=18;align=center;html=1;fillColor=#A9C4EB;swimlaneFillColor=#ffffff;" value="Payment" vertex="1">
+          <mxGeometry height="180" width="220" x="1240" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.PaymentId" parent="Payment" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.PaymentId.0" parent="Payment.PaymentId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="PK" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.PaymentId.1" parent="Payment.PaymentId" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;fontStyle=5;" value="PaymentId" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Date" parent="Payment" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Date.0" parent="Payment.Date" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Date.1" parent="Payment.Date" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Date" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Amount" parent="Payment" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Amount.0" parent="Payment.Amount" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Amount.1" parent="Payment.Amount" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Amount" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Method" parent="Payment" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Method.0" parent="Payment.Method" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.Method.1" parent="Payment.Method" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="Method" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.ConfirmationNumber" parent="Payment" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
+          <mxGeometry height="30" width="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.ConfirmationNumber.0" parent="Payment.ConfirmationNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=1;html=1;overflow=hidden;fillColor=none;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment.ConfirmationNumber.1" parent="Payment.ConfirmationNumber" style="shape=partialRectangle;connectable=0;top=0;left=0;bottom=0;right=0;html=1;overflow=hidden;fillColor=none;align=left;spacingLeft=6;" value="ConfirmationNumber" vertex="1">
+          <mxGeometry height="30" width="160" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e174" edge="1" parent="1" source="RoomAmenity.RoomNumber" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Room.RoomNumber" value="Has">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e175" edge="1" parent="1" source="Room.HotelId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Hotel.HotelId" value="Contains">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="215" />
+              <mxPoint x="780" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e176" edge="1" parent="1" source="Hotel.ManagerId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Staff.StaffId" value="Manage">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="245" />
+              <mxPoint x="1180" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e177" edge="1" parent="1" source="Staff.HotelId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Hotel.HotelId" value="Works At">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="185" />
+              <mxPoint x="1120" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e178" edge="1" parent="1" source="Reservations_Rooms.RoomNumber" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Room.RoomNumber" value="Books">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="435" />
+              <mxPoint x="440" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e179" edge="1" parent="1" source="Reservations_Rooms.ReservationId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Reservation.ReservationId" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="405" />
+              <mxPoint x="780" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e180" edge="1" parent="1" source="Reservations_Guests.GuestId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Guest.GuestId" value="Make">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="635" />
+              <mxPoint x="400" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e181" edge="1" parent="1" source="Reservations_Guests.ReservationId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Reservation.ReservationId" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="605" />
+              <mxPoint x="800" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e182" edge="1" parent="1" source="GuestContact.GuestId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Guest.GuestId" value="Has">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="865" />
+              <mxPoint x="60" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e183" edge="1" parent="1" source="Reservations_Services.ReservationId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Reservation.ReservationId" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="365" />
+              <mxPoint x="1180" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e184" edge="1" parent="1" source="Reservations_Services.ServiceId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Service.ServiceId" value="Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="395" />
+              <mxPoint x="1500" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e185" edge="1" parent="1" source="Service.StaffId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Staff.StaffId" value="Provide">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1540" y="665" />
+              <mxPoint x="1540" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e186" edge="1" parent="1" source="Reservations_Payments.ReservationId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Reservation.ReservationId" value="Have">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="825" />
+              <mxPoint x="820" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e187" edge="1" parent="1" source="Reservations_Payments.PaymentId" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Payment.PaymentId" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="855" />
+              <mxPoint x="1160" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
